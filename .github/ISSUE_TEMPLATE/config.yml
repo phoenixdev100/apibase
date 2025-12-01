@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 Documentation
+    url: https://github.com/phoenixdev100/apibase/tree/main/docs
+    about: Check the docs before opening an issue
+  - name: 💬 Discussions
+    url: https://github.com/phoenixdev100/apibase/discussions
+    about: For questions and general conversation
+  - name: 🔒 Security Vulnerability
+    url: https://github.com/phoenixdev100/apibase/security/advisories/new
+    about: Report security issues privately — never in public issues
