@@ -1,79 +1,139 @@
-# temp-repo
+# apibase
 
-A clean and simple project repository.
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Node](https://img.shields.io/badge/node-%3E%3D18-green)
+![Deps](https://img.shields.io/badge/dependencies-zero-brightgreen)
 
-## Overview
-
-This repository serves as a starting point for experimenting with Git workflows,
-version control best practices, and project structure organization.
+A lightweight, zero-dependency Node.js web application with a complete
+documentation suite. Built to demonstrate clean architecture — routing,
+middleware, configuration, and testing — using only the Node.js standard
+library.
 
 ## Features
 
-- Well-organized project structure
-- Clear documentation
-- Git workflow examples
+- 🚀 Zero runtime dependencies — only `node:http` and friends
+- 🧭 Clean separation: `server` → `middleware` → `router` → `handlers`
+- ⚙️ Environment-based configuration with sane defaults
+- 🧪 Built-in test suite using `node:test`
+- 📚 Comprehensive docs — guides, ADRs, API reference, and a full
+  [Markdown syntax showcase](docs/markdown-syntax.md)
 
-## Getting Started
+## Quick Start
 
-### Prerequisites
+```bash
+# Clone
+git clone https://github.com/phoenixdev100/apibase.git
+cd apibase
 
-- Git installed on your machine
-- A GitHub account
+# Install & configure
+npm install
+cp .env.example .env
 
-### Installation
+# Run
+npm start
+```
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/phoenixdev100/temp-repo.git
-   ```
+Server starts on http://localhost:3000 — try `GET /health`.
 
-2. Navigate to the project directory:
-   ```bash
-   cd temp-repo
-   ```
+Full guide: [docs/getting-started.md](docs/getting-started.md)
 
-3. Start exploring and building!
+## API Endpoints
 
-## Usage
+| Method | Path      | Description              |
+|--------|-----------|--------------------------|
+| `GET`  | `/`       | Welcome message          |
+| `GET`  | `/health` | Health check             |
+| `GET`  | `/items`  | List items (`?limit=n`)  |
 
-Use this repository as a sandbox for testing Git commands, branching strategies,
-and collaboration workflows.
+See [docs/api.md](docs/api.md) for details.
 
 ## Project Structure
 
 ```
-temp-repo/
-├── docs/           # Documentation (roadmap, API, deployment, changelog)
-├── src/            # Application source code
-│   ├── server.js   # HTTP server entry point
-│   ├── routes.js   # Route handlers
-│   ├── middleware.js
-│   └── utils.js    # Helper functions
-├── tests/          # Unit tests
-├── package.json
+apibase/
+├── .github/
+│   ├── ISSUE_TEMPLATE/      # Bug, feature & question templates
+│   └── PULL_REQUEST_TEMPLATE.md
+├── docs/
+│   ├── adr/                 # Architecture Decision Records
+│   ├── api.md               # API reference
+│   ├── architecture.md      # System design
+│   ├── changelog.md         # Release history
+│   ├── coding-standards.md  # Style guide
+│   ├── configuration.md     # Env var reference
+│   ├── deployment.md        # Deploy guide
+│   ├── faq.md               # Common questions
+│   ├── getting-started.md   # 5-minute tutorial
+│   ├── git-workflow.md      # Branching & commits
+│   ├── glossary.md          # Terms & definitions
+│   ├── ideas.md             # Brainstorm & roadmap ideas
+│   ├── installation.md      # Platform-specific setup
+│   ├── markdown-syntax.md   # GitHub markdown showcase
+│   ├── roadmap.md           # Project phases
+│   ├── setup.md             # Local setup
+│   ├── testing.md           # Test guide
+│   ├── troubleshooting.md   # Common issues
+│   └── usage.md             # Day-to-day usage
+├── src/
+│   ├── server.js            # HTTP server entry point
+│   ├── config.js            # Environment configuration
+│   ├── routes.js            # Route handlers
+│   ├── middleware.js        # Request logging & errors
+│   └── utils.js             # Helpers (query, JSON)
+├── tests/
+│   └── utils.test.js        # Unit tests
+├── .env.example
 ├── .gitignore
-└── README.md
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── CITATION.md
+├── LICENSE
+├── package.json
+├── README.md
+├── SECURITY.md
+└── SUPPORT.md
 ```
 
 ## Scripts
 
-```bash
-npm start   # Start the development server
-npm test    # Run the test suite
-```
+| Command       | Description                    |
+|---------------|--------------------------------|
+| `npm start`   | Start the development server   |
+| `npm test`    | Run the test suite             |
+
+## Documentation
+
+Everything lives in [`docs/`](docs/):
+
+| Doc | What it covers |
+|-----|----------------|
+| [getting-started](docs/getting-started.md) | 5-minute quickstart |
+| [installation](docs/installation.md) | Setup on any platform |
+| [usage](docs/usage.md) | Day-to-day usage |
+| [api](docs/api.md) | Endpoint reference |
+| [architecture](docs/architecture.md) | How it fits together |
+| [configuration](docs/configuration.md) | All env variables |
+| [testing](docs/testing.md) | Writing & running tests |
+| [git-workflow](docs/git-workflow.md) | Branches & commits |
+| [coding-standards](docs/coding-standards.md) | Style guide |
+| [adr/](docs/adr/) | Why decisions were made |
+| [troubleshooting](docs/troubleshooting.md) | Fix common issues |
+| [faq](docs/faq.md) | Quick answers |
+| [markdown-syntax](docs/markdown-syntax.md) | All GitHub markdown features |
 
 ## Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m "Add amazing feature"`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) —
+fork, branch, test, and open a PR with the template.
+
+- 🐛 Found a bug? [Open an issue](../../issues/new?template=bug_report.md)
+- 💡 Have an idea? [Request a feature](../../issues/new?template=feature_request.md)
+- ❓ Question? [Discussions](../../discussions) or [SUPPORT.md](SUPPORT.md)
+
+## Security
+
+Please report vulnerabilities privately — see [SECURITY.md](SECURITY.md).
 
 ## License
 
-This project is open source and available for learning purposes.
-
-## Author
-
-**Deepak** - [phoenixdev100](https://github.com/phoenixdev100)
+[MIT](LICENSE) © 2026 [Deepak](https://github.com/phoenixdev100)
