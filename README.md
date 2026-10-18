@@ -39,6 +39,29 @@ version control best practices, and project structure organization.
 Use this repository as a sandbox for testing Git commands, branching strategies,
 and collaboration workflows.
 
+## Project Structure
+
+```
+temp-repo/
+├── docs/           # Documentation (roadmap, API, deployment, changelog)
+├── src/            # Application source code
+│   ├── server.js   # HTTP server entry point
+│   ├── routes.js   # Route handlers
+│   ├── middleware.js
+│   └── utils.js    # Helper functions
+├── tests/          # Unit tests
+├── package.json
+├── .gitignore
+└── README.md
+```
+
+## Scripts
+
+```bash
+npm start   # Start the development server
+npm test    # Run the test suite
+```
+
 ## Contributing
 
 1. Fork the repository
