@@ -8,8 +8,8 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/phoenixdev100/temp-repo.git
-   cd temp-repo
+   git clone https://github.com/phoenixdev100/apibase.git
+   cd apibase
    ```
 
 2. **Install dependencies**
