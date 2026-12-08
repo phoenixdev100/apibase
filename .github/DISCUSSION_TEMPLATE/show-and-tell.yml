@@ -1,0 +1,29 @@
+title: "🎉 Show and Tell: "
+labels: ["show-and-tell"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share what you've built with or contributed to this project!
+
+  - type: textarea
+    id: project
+    attributes:
+      label: What did you build?
+      description: Describe your project, tool, or contribution.
+      placeholder: "I built..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: link
+    attributes:
+      label: Link
+      description: URL to your project, PR, or demo (if any).
+      placeholder: "https://..."
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: How did apibase help?
+      description: What part of the project was useful to you?

@@ -1,0 +1,15 @@
+# Code owners — auto-request reviews from these people
+# when matching files are changed in a pull request.
+
+# Default owner for everything
+*                       @phoenixdev100
+
+# Documentation
+*.md                    @phoenixdev100
+docs/                   @phoenixdev100
+.github/                @phoenixdev100
+
+# Source code
+/src/                   @phoenixdev100
+/tests/                 @phoenixdev100
+/package.json           @phoenixdev100

@@ -1,0 +1,32 @@
+title: "❓ Question: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask anything about the project! Check [docs/](https://github.com/phoenixdev100/apibase/tree/main/docs)
+        first - your answer might already be there.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Be as specific as possible - include code snippets if relevant.
+      placeholder: "How do I..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What are you trying to accomplish?
+
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: What have you tried?
+      options:
+        - label: Read the documentation
+        - label: Searched existing issues/discussions
+        - label: Checked the troubleshooting guide
