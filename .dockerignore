@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+.git
+.github
+.env
+.env.local
+docs
+tests
+.vscode
+.idea
+*.log
+.DS_Store
+Thumbs.db
+coverage
+dist
+build
+*.md
