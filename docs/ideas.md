@@ -18,6 +18,6 @@ developer experience.
 - [ ] Docker support
 
 ## Design Principles
-1. Keep it simple — no unnecessary dependencies
+1. Keep it simple - no unnecessary dependencies
 2. Every module should have a single responsibility
 3. Documentation alongside code, not after

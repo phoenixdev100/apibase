@@ -6,7 +6,7 @@
 npm test
 ```
 
-This executes `node --test tests/` — Node.js built-in test runner, no
+This executes `node --test tests/` - Node.js built-in test runner, no
 framework needed.
 
 ## Test Structure
@@ -16,7 +16,7 @@ tests/
 └── utils.test.js    # Tests for src/utils.js
 ```
 
-Convention: mirror `src/` structure — `src/foo.js` → `tests/foo.test.js`.
+Convention: mirror `src/` structure - `src/foo.js` → `tests/foo.test.js`.
 
 ## Writing a Test
 
@@ -57,7 +57,7 @@ test("async operation", async () => {
 | `utils.js`        | `parseQuery` edge cases, `sendJson`     |
 | `routes.js`       | Each route returns correct status/body  |
 | `middleware.js`   | Logger output, error handler response   |
-| `server.js`       | Integration — start on random port      |
+| `server.js`       | Integration - start on random port      |
 | `config.js`       | Env var parsing, defaults               |
 
 ## Mocking HTTP Responses
@@ -86,5 +86,5 @@ node --test --experimental-test-coverage tests/
 ## CI
 
 Tests run on every push via GitHub Actions (see `.github/workflows/`).
-Keep them fast (< 5s total) and deterministic — no network calls, no fixed
+Keep them fast (< 5s total) and deterministic - no network calls, no fixed
 ports.

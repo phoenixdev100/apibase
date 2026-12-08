@@ -11,7 +11,7 @@ Another process is using port 3000.
 **Fix:**
 
 ```bash
-# Windows — find and kill the process
+# Windows - find and kill the process
 netstat -ano | findstr :3000
 taskkill /PID <pid> /F
 
@@ -21,7 +21,7 @@ PORT=3001 npm start
 
 ### Server starts but requests hang
 
-Check that your handler calls `res.end()` or uses `sendJson` — a handler
+Check that your handler calls `res.end()` or uses `sendJson` - a handler
 that never ends the response will hang the client.
 
 ### `Cannot find module './routes'`
@@ -38,12 +38,12 @@ which executes `node src/server.js` from the project root.
 
 ### `.env` changes not taking effect
 
-Environment variables are read at server start — **restart the server**
+Environment variables are read at server start - **restart the server**
 after editing `.env`.
 
 ### `process.env.PORT` is undefined
 
-Expected — we default to `3000` in `src/config.js`. Set `PORT` in `.env`
+Expected - we default to `3000` in `src/config.js`. Set `PORT` in `.env`
 to override.
 
 ## Test Issues
@@ -77,15 +77,15 @@ git commit -m "Remove .env from tracking"
 # Add to .gitignore if not already there
 ```
 
-Then **rotate any secrets** that were committed — assume they're compromised.
+Then **rotate any secrets** that were committed - assume they're compromised.
 
 ### Merge conflicts in `docs/`
 
-Documentation conflicts are common — resolve by keeping both sections
+Documentation conflicts are common - resolve by keeping both sections
 when they're additive, or merging the text manually.
 
 ## Still Stuck?
 
-- [FAQ](faq.md) — quick answers
-- [GitHub Discussions](../../discussions) — ask the community
-- [Open an issue](../../issues) — bug reports welcome
+- [FAQ](faq.md) - quick answers
+- [GitHub Discussions](../../discussions) - ask the community
+- [Open an issue](../../issues) - bug reports welcome

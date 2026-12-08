@@ -68,9 +68,9 @@ refactor(middleware): extract logger into own module
 
 ### Rules
 
-- **Imperative mood** — "add" not "added"/"adds"
+- **Imperative mood** - "add" not "added"/"adds"
 - **Lowercase** after the colon, no trailing period
-- **Scope** optional but encouraged — use module name (`routes`, `utils`)
+- **Scope** optional but encouraged - use module name (`routes`, `utils`)
 - Keep the first line under **72 characters**
 - Body explains *why*, not *what* (the diff shows what)
 
@@ -89,7 +89,7 @@ refactor(middleware): extract logger into own module
 
 | Strategy  | When                        |
 |-----------|-----------------------------|
-| Squash    | Default — clean history     |
+| Squash    | Default - clean history     |
 | Merge     | For long-running branches   |
 | Rebase    | Personal branches only      |
 

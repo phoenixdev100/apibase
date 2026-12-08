@@ -5,12 +5,12 @@
 ### What is this project?
 
 A lightweight Node.js web application built with zero external dependencies.
-It demonstrates clean architecture patterns — middleware, routing, and
-configuration management — using only the standard library.
+It demonstrates clean architecture patterns - middleware, routing, and
+configuration management - using only the standard library.
 
 ### Why no frameworks like Express?
 
-Intentional choice — see [ADR-0001](adr/0001-use-plain-node-http.md). Using
+Intentional choice - see [ADR-0001](adr/0001-use-plain-node-http.md). Using
 `node:http` directly keeps the dependency surface at zero and makes the
 internals easy to understand.
 
@@ -29,9 +29,9 @@ future-proofs the project for when dependencies are added.
 ### Where do I put my secrets?
 
 Create a `.env` file in the project root (it's gitignored). Copy
-`.env.example` as a starting point — never commit real secrets.
+`.env.example` as a starting point - never commit real secrets.
 
-### The server won't start — what now?
+### The server won't start - what now?
 
 1. Check the port isn't already in use: `netstat -ano | findstr :3000`
 2. Try a different port: `PORT=3001 npm start`
@@ -49,7 +49,7 @@ Create a `.env` file in the project root (it's gitignored). Copy
 ### Why do I get a 500 on unknown routes?
 
 Unknown routes fall through to `errorHandler` in `src/middleware.js`. If a
-handler throws unexpectedly, it also lands there — check server logs for the
+handler throws unexpectedly, it also lands there - check server logs for the
 request line.
 
 ## Development
@@ -64,7 +64,7 @@ This runs all files in `tests/` using Node's built-in test runner.
 
 ### How do I contribute?
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) — the short version: fork, branch,
+See [CONTRIBUTING.md](../CONTRIBUTING.md) - the short version: fork, branch,
 test, PR with the template filled in.
 
 ### Where should I ask questions?

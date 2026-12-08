@@ -40,7 +40,7 @@ harmful.
 
 ## Scope
 
-This Code of Conduct applies within all community spaces — issues, pull
+This Code of Conduct applies within all community spaces - issues, pull
 requests, discussions, and any other public channels associated with the
 project. It also applies when an individual is officially representing the
 community in public spaces.
@@ -59,11 +59,11 @@ reporter of any incident.
 Community leaders will follow these Community Impact Guidelines to determine
 the consequences for any action they deem in violation of this Code of Conduct:
 
-1. **Correction** — A private, written warning with an explanation of the
+1. **Correction** - A private, written warning with an explanation of the
    violation and why the behavior was inappropriate.
-2. **Warning** — A warning with consequences for continued behavior.
-3. **Temporary Ban** — A temporary ban from community spaces.
-4. **Permanent Ban** — A permanent ban from all community spaces.
+2. **Warning** - A warning with consequences for continued behavior.
+3. **Temporary Ban** - A temporary ban from community spaces.
+4. **Permanent Ban** - A permanent ban from all community spaces.
 
 ## Attribution
 

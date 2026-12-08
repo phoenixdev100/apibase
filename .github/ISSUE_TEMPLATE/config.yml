@@ -8,4 +8,4 @@ contact_links:
     about: For questions and general conversation
   - name: 🔒 Security Vulnerability
     url: https://github.com/phoenixdev100/apibase/security/advisories/new
-    about: Report security issues privately — never in public issues
+    about: Report security issues privately - never in public issues

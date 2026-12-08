@@ -49,7 +49,7 @@ curl "http://localhost:3000/items?limit=10"
 
 ## Configuration
 
-All configuration is via environment variables — see
+All configuration is via environment variables - see
 [configuration.md](configuration.md) for the full reference.
 
 Quick example:
@@ -68,7 +68,7 @@ $env:PORT="8080"; npm start
 npm test
 ```
 
-Watch mode isn't built in — re-run after changes.
+Watch mode isn't built in - re-run after changes.
 
 ## Project Layout for Users
 

@@ -54,7 +54,7 @@ Let's add a tiny change so you can see the workflow:
 
 1. Open `src/routes.js`
 2. Find the `"GET /"` handler and change the message
-3. Save — no restart tooling, so stop (`Ctrl+C`) and `npm start` again
+3. Save - no restart tooling, so stop (`Ctrl+C`) and `npm start` again
 4. `curl http://localhost:3000/` shows your new message
 
 ## Step 6: Run the Tests
@@ -72,6 +72,6 @@ npm test
 
 ## Need Help?
 
-- [FAQ](faq.md) — quick answers
-- [Troubleshooting](troubleshooting.md) — when things break
-- [SUPPORT.md](../SUPPORT.md) — where to ask
+- [FAQ](faq.md) - quick answers
+- [Troubleshooting](troubleshooting.md) - when things break
+- [SUPPORT.md](../SUPPORT.md) - where to ask

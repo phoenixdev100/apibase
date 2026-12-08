@@ -5,17 +5,17 @@
 ![Deps](https://img.shields.io/badge/dependencies-zero-brightgreen)
 
 A lightweight, zero-dependency Node.js web application with a complete
-documentation suite. Built to demonstrate clean architecture — routing,
-middleware, configuration, and testing — using only the Node.js standard
+documentation suite. Built to demonstrate clean architecture - routing,
+middleware, configuration, and testing - using only the Node.js standard
 library.
 
 ## Features
 
-- 🚀 Zero runtime dependencies — only `node:http` and friends
+- 🚀 Zero runtime dependencies - only `node:http` and friends
 - 🧭 Clean separation: `server` → `middleware` → `router` → `handlers`
 - ⚙️ Environment-based configuration with sane defaults
 - 🧪 Built-in test suite using `node:test`
-- 📚 Comprehensive docs — guides, ADRs, API reference, and a full
+- 📚 Comprehensive docs - guides, ADRs, API reference, and a full
   [Markdown syntax showcase](docs/markdown-syntax.md)
 
 ## Quick Start
@@ -33,7 +33,7 @@ cp .env.example .env
 npm start
 ```
 
-Server starts on http://localhost:3000 — try `GET /health`.
+Server starts on http://localhost:3000 - try `GET /health`.
 
 Full guide: [docs/getting-started.md](docs/getting-started.md)
 
@@ -123,7 +123,7 @@ Everything lives in [`docs/`](docs/):
 
 ## Contributing
 
-Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) —
+Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) -
 fork, branch, test, and open a PR with the template.
 
 - 🐛 Found a bug? [Open an issue](../../issues/new?template=bug_report.md)
@@ -132,7 +132,7 @@ fork, branch, test, and open a PR with the template.
 
 ## Security
 
-Please report vulnerabilities privately — see [SECURITY.md](SECURITY.md).
+Please report vulnerabilities privately - see [SECURITY.md](SECURITY.md).
 
 ## License
 

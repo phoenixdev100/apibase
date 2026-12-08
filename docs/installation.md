@@ -107,4 +107,4 @@ rm -rf apibase    # Linux/macOS
 Remove-Item -Recurse apibase   # Windows PowerShell
 ```
 
-That's it — there are no global installs or system-level changes.
+That's it - there are no global installs or system-level changes.

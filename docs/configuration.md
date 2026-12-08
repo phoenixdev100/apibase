@@ -24,13 +24,13 @@ cp .env.example .env
 > file support without extra dependencies, either export vars in your shell
 > or use a loader like `node --env-file=.env src/server.js` (Node 20+).
 
-### Shell — Linux/macOS
+### Shell - Linux/macOS
 
 ```bash
 PORT=8080 NODE_ENV=production npm start
 ```
 
-### PowerShell — Windows
+### PowerShell - Windows
 
 ```powershell
 $env:PORT = "8080"

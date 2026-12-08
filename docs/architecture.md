@@ -14,8 +14,8 @@ and starts listening on the configured port.
 
 ### `src/middleware.js`
 Cross-cutting concerns:
-- `requestLogger` — logs method, URL, status code, and duration
-- `errorHandler` — returns consistent 500 responses
+- `requestLogger` - logs method, URL, status code, and duration
+- `errorHandler` - returns consistent 500 responses
 
 ### `src/routes.js`
 Route table mapping `METHOD /path` to handler functions.
@@ -23,9 +23,9 @@ Handlers receive `(req, res, query)` and use `sendJson` for responses.
 
 ### `src/utils.js`
 Shared helpers:
-- `parseQuery` — parses URL query strings into objects
-- `sendJson` — writes JSON responses with correct headers
-- `notFound` — standard 404 response
+- `parseQuery` - parses URL query strings into objects
+- `sendJson` - writes JSON responses with correct headers
+- `notFound` - standard 404 response
 
 ### `src/config.js`
 Centralized configuration loaded from environment variables with
@@ -39,6 +39,6 @@ sensible defaults.
 5. Unmatched routes fall through to `errorHandler` (404/500)
 
 ## Decisions
-- **No framework** — plain `node:http` keeps dependencies at zero
-- **CommonJS** — matches Node.js defaults, no build step needed
-- **Env-based config** — twelve-factor style, easy to deploy anywhere
+- **No framework** - plain `node:http` keeps dependencies at zero
+- **CommonJS** - matches Node.js defaults, no build step needed
+- **Env-based config** - twelve-factor style, easy to deploy anywhere

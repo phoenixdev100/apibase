@@ -44,12 +44,12 @@ This policy applies to:
 
 Out of scope:
 
-- Issues in third-party dependencies — report those upstream
+- Issues in third-party dependencies - report those upstream
 - Denial-of-service against your own instance
 - Social engineering or physical attacks
 
 ## Security Best Practices for Users
 
-- Never commit real secrets — use `.env` (gitignored) and `.env.example` as a template
+- Never commit real secrets - use `.env` (gitignored) and `.env.example` as a template
 - Rotate any credentials that may have been exposed
 - Keep dependencies updated: `npm audit` and `npm update`

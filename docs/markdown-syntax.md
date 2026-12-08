@@ -1,7 +1,7 @@
 # GitHub Markdown Syntax Guide
 
 A complete reference for everything GitHub-flavored Markdown supports.
-This file doubles as a live demo — view it rendered on GitHub.
+This file doubles as a live demo - view it rendered on GitHub.
 
 ## Table of Contents
 
@@ -142,7 +142,7 @@ Autolinks work without syntax: https://github.com
 Relative image paths also work: `![diagram](./images/diagram.png)`
 
 > [!IMPORTANT]
-> Image alt text is required for accessibility — describe the image,
+> Image alt text is required for accessibility - describe the image,
 > don't just say "image".
 
 ---
@@ -216,7 +216,7 @@ npm install && npm start
 | 1    | 2      | 3     |
 
 > [!TIP]
-> You don't need to align the pipes perfectly — GitHub parses them anyway.
+> You don't need to align the pipes perfectly - GitHub parses them anyway.
 > Alignment colons (`:---`, `:--:`, `---:`) control text alignment.
 
 ---
@@ -283,7 +283,7 @@ Uses HTML `<details>` and `<summary>`:
 <details>
 <summary>Click to expand</summary>
 
-Hidden content goes here — markdown **works** inside.
+Hidden content goes here - markdown **works** inside.
 
 - Lists too
 - And code:
@@ -296,9 +296,9 @@ const hidden = true;
 ```
 
 <details>
-<summary>Click to expand — example content</summary>
+<summary>Click to expand - example content</summary>
 
-Hidden content goes here — markdown **works** inside.
+Hidden content goes here - markdown **works** inside.
 
 - Lists too
 - And code:

@@ -34,10 +34,10 @@
    ```
 
 6. **Verify**
-   Open http://localhost:3000 — you should see a JSON welcome message.
+   Open http://localhost:3000 - you should see a JSON welcome message.
    Health check: http://localhost:3000/health
 
 ## Troubleshooting
 
-- **Port already in use** — set `PORT=3001` in `.env`
-- **`npm` not recognized** — reinstall Node.js and restart your terminal
+- **Port already in use** - set `PORT=3001` in `.env`
+- **`npm` not recognized** - reinstall Node.js and restart your terminal
