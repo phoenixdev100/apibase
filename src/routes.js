@@ -2,7 +2,7 @@ const { parseQuery, sendJson, notFound } = require("./utils");
 
 const routes = {
   "GET /": (req, res) => {
-    sendJson(res, 200, { message: "Welcome to temp-repo API" });
+    sendJson(res, 200, { message: "Welcome to apibase API" });
   },
 
   "GET /health": (req, res) => {

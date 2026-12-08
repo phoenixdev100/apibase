@@ -1,5 +1,5 @@
 {
-  "name": "temp-repo",
+  "name": "apibase",
   "version": "0.1.0",
   "description": "A simple Node.js web application",
   "main": "src/server.js",
