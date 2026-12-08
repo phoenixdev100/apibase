@@ -9,7 +9,7 @@ Returns a welcome message.
 
 **Response**
 ```json
-{ "message": "Welcome to temp-repo API" }
+{ "message": "Welcome to apibase API" }
 ```
 
 ### `GET /health`
